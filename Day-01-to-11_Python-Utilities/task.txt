@@ -1,0 +1,2 @@
+Learn Python||done
+Practice Coding||not_done

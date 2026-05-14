@@ -1,0 +1,23 @@
+[
+  {
+    "id": "201",
+    "name": "Ali",
+    "email": "ali@example.com",
+    "location": "Lahore",
+    "is_active": "True"
+  },
+  {
+    "id": "202",
+    "name": "Sara",
+    "email": "sara@example.com",
+    "location": "Karachi",
+    "is_active": "False"
+  },
+  {
+    "id": "203",
+    "name": "Omar",
+    "email": "omar@example.com",
+    "location": "Islamabad",
+    "is_active": "True"
+  }
+]

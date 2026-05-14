@@ -1,0 +1,10 @@
+{
+  "user.id": 1,
+  "user.name": "Ali",
+  "user.email": "ali@example.com",
+  "user.address.city": "Hyderabad",
+  "user.address.pincode": 110001,
+  "roles.0": "admin",
+  "roles.1": "editor",
+  "is_active": true
+}
